@@ -41,7 +41,7 @@ The dataset is in an xls file. Each row has the next information:
 ### Citation Information
  * **In General**
 
-   *Zheng, Y. and Burke, R. and Mobasher, B.* **"Differential Context Relaxation for Context-aware Travel Recommendation"**. 13th International Conference on Electronic Commerce and Web Technologies (EC-WEB 2012), pp. 88--99, 2012
+   *Zheng, Y. and Burke, R. and Mobasher, B.* **Differential Context Relaxation for Context-aware Travel Recommendation**. 13th International Conference on Electronic Commerce and Web Technologies (EC-WEB 2012), pp. 88--99, 2012
 
 * **In Latex**
 
