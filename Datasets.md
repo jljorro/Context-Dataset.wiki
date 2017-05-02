@@ -26,20 +26,33 @@ This dataset contains online reviews on [Tripadvisor](https://www.tripadvisor.co
 * 1202 users.
 * 1890 hotels.
 
+### Dataset configuration
+
+The dataset is in an xls file. Each row has the next information:
+* *ID_User* user identity number.
+* *USER_STATE* state where live the user. All data is from United States.
+* *USER_TIMEZONE* United State timezone: *Eastern, Central, Mountain, Pacific*.
+* *ID_HOTEL* hotel identity number.
+* *HOTEL_CITY* city where is located the hotel.
+* *HOTEL_STATE* state where is located the hotel.
+* *TRIP_TYPE* number that represent the **trip type** (1 = *Family*, 2 = *Couples*, 3 = *Business*, 4 = *Solo trip*, 5 = *Friends*).
+* *RATING* a rating value. From 1 to 5. 
+
 ### Citation Information
+ * **In General**
 
-Zheng, Y. and Burke, R. and Mobasher, B. "Differential Context Relaxation for Context-aware Travel Recommendation". 13th International Conference on Electronic Commerce and Web 
-Technologies (EC-WEB 2012), pp. 88--99, 2012
+   *Zheng, Y. and Burke, R. and Mobasher, B.* **"Differential Context Relaxation for Context-aware Travel Recommendation"**. 13th International Conference on Electronic Commerce and Web Technologies (EC-WEB 2012), pp. 88--99, 2012
 
-* Latex
+* **In Latex**
 
-```
-@inproceedings{
+  ```
+  @inproceedings{
     zheng2012dcr,
+    tittle={Differential Context Relaxation for Context-aware Travel Recommendation},
     author={Zheng, Y. and Burke, R. and Mobasher, B.},
     booktitle={13th International Conference on Electronic Commerce and Web Technologies (EC-WEB 2012)},
     doi = {10.1007/978-3-642-32273-0_8},
     pages={88--99},
     year={2012}
-}
-```
+  }
+  ```
