@@ -33,7 +33,7 @@ Technologies (EC-WEB 2012), pp. 88--99, 2012
 
 * Latex
 
-***Latex
+'''Latex
 @inproceedings{
     zheng2012dcr,
     author={Zheng, Y. and Burke, R. and Mobasher, B.},
@@ -42,4 +42,4 @@ Technologies (EC-WEB 2012), pp. 88--99, 2012
     pages={88--99},
     year={2012}
 }
-***
+'''
