@@ -6,7 +6,7 @@ This page explain all dataset used in this project. If another dataset is includ
 
 In this table is resumed all datasets included in the project, when they were included and who included them:
 
-| Dataset name | Type dataset | Date included | User |
+| Dataset name | Type dataset | Date posted | User |
 |---|---|---|---|
 |Mobile Frappe| App usage logs |2 - May - 2017 | jljorro |
 |Movie DePaulMovie| Movies | 2 - May - 2017 | jljorro |
@@ -16,3 +16,30 @@ In this table is resumed all datasets included in the project, when they were in
 |Travel STS| Tourist POIs | 2 - May - 2017 | jljorro |
 |Travel TripAdvisor v1| Hotels Reviews | 2 - May - 2017 | jljorro |
 |Travel TripAdvisor v2| Hotels Reviews | 2 - May - 2017 | jljorro |
+
+Next, it is explained each dataset in detail.
+
+## Travel TripAdvisor v1
+
+This dataset contains online reviews on [Tripadvisor](https://www.tripadvisor.com/). All reviews are about hotels. The only context information is **trip type**. The values of this attribute are: *Family, Couples, Business, Solo travel* and *Friends*. This dataset contains:
+* 4669 ratings.
+* 1202 users.
+* 1890 hotels.
+
+### Citation Information
+
+Zheng, Y. and Burke, R. and Mobasher, B. "Differential Context Relaxation for Context-aware Travel Recommendation". 13th International Conference on Electronic Commerce and Web 
+Technologies (EC-WEB 2012), pp. 88--99, 2012
+
+* Latex
+
+***Latex
+@inproceedings{
+    zheng2012dcr,
+    author={Zheng, Y. and Burke, R. and Mobasher, B.},
+    booktitle={13th International Conference on Electronic Commerce and Web Technologies (EC-WEB 2012)},
+    doi = {10.1007/978-3-642-32273-0_8},
+    pages={88--99},
+    year={2012}
+}
+***
