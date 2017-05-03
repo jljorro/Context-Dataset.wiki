@@ -21,7 +21,7 @@ Next, it is explained each dataset in detail.
 
 ## InCarMusic
 
-This dataset contains music ratings values. As context information this dataset has: **driving style, landscape, mood, natural phenomena, road type, sleepiness, traffic condition** and *weather**. The problem in this dataset is that for each user/rating there is only one context data, the rest is null. This dataset contains:
+This dataset contains music ratings values. As context information this dataset has: **driving style, landscape, mood, natural phenomena, road type, sleepiness, traffic condition** and **weather**. The problem in this dataset is that for each user/rating there is only one context data, the rest is null. This dataset contains:
 * 4012 ratings
 * 42 users
 * 139 songs
