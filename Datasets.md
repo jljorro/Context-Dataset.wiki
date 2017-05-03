@@ -14,7 +14,7 @@ In this table is resumed all datasets included in the project, when they were in
 |Restaurant JapanRestaurant| Restaurants | 2 - May - 2017 | jljorro |
 |Restaurant TijuanaRestaurant| Restaurants | 2 - May - 2017 | jljorro |
 |Travel STS| Tourist POIs | 2 - May - 2017 | jljorro |
-|Travel TripAdvisor v1| Hotels Reviews | 2 - May - 2017 | jljorro |
+|[Travel TripAdvisor v1](#travel-tripadvisor-v1)| Hotels Reviews | 2 - May - 2017 | jljorro |
 |Travel TripAdvisor v2| Hotels Reviews | 2 - May - 2017 | jljorro |
 
 Next, it is explained each dataset in detail.
@@ -37,6 +37,45 @@ The dataset is in an xls file. Each row has the next information:
 * *HOTEL_STATE* state where is located the hotel.
 * *TRIP_TYPE* number that represent the **trip type** (1 = *Family*, 2 = *Couples*, 3 = *Business*, 4 = *Solo trip*, 5 = *Friends*).
 * *RATING* a rating value. From 1 to 5. 
+
+### Citation Information
+ * **In General**
+
+   *Zheng, Y. and Burke, R. and Mobasher, B.* **Differential Context Relaxation for Context-aware Travel Recommendation**. 13th International Conference on Electronic Commerce and Web Technologies (EC-WEB 2012), pp. 88--99, 2012
+
+* **In Latex**
+
+  ```
+  @inproceedings{
+    zheng2012dcr,
+    tittle={Differential Context Relaxation for Context-aware Travel Recommendation},
+    author={Zheng, Y. and Burke, R. and Mobasher, B.},
+    booktitle={13th International Conference on Electronic Commerce and Web Technologies (EC-WEB 2012)},
+    doi = {10.1007/978-3-642-32273-0_8},
+    pages={88--99},
+    year={2012}
+  }
+  ```
+
+## Travel TripAdvisor v2
+
+This dataset is a second version of the last dataset. Like the first version, all reviews are about hotels. The only context information is **trip type**. The values of this attribute are: *Family, Couples, Business, Solo travel* and *Friends*. This dataset contains:
+* 14175 ratings.
+* 2731 users.
+* 2269 hotels.
+
+### Dataset configuration
+
+The dataset is in an csv file. Each row has the next information:
+* *UserID* user identity number.
+* *ItemID* hotel identity number.
+* *Rating* a rating value. From 1 to 5.
+* *UserState* state where live the user. All data is from United States.
+* *UserTimeZone* United State, Australia and Canada timezones.
+* *ItemCity* city where is located the hotel.
+* *ItemState* state where is located the hotel.
+* *ItemTimeZone* United State timezones.
+* *TripType* **trip type** value: *SOLO, COUPLES, FAMILY, BUSINESS* and *FRIENDS*.
 
 ### Citation Information
  * **In General**
