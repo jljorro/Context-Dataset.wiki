@@ -10,7 +10,7 @@ In this table is resumed all datasets included in the project, when they were in
 |---|---|---|---|
 |Mobile Frappe| App usage logs |2 - May - 2017 | jljorro |
 |Movie DePaulMovie| Movies | 2 - May - 2017 | jljorro |
-|Music InCarMusic| Music | 2 - May - 2017 | jljorro |
+|[InCarMusic](Datasets#incarmusic)| Music | 2 - May - 2017 | jljorro |
 |Restaurant JapanRestaurant| Restaurants | 2 - May - 2017 | jljorro |
 |Restaurant TijuanaRestaurant| Restaurants | 2 - May - 2017 | jljorro |
 |Travel STS| Tourist POIs | 2 - May - 2017 | jljorro |
@@ -18,6 +18,40 @@ In this table is resumed all datasets included in the project, when they were in
 |[Travel TripAdvisor v2](Datasets#travel-tripadvisor-v2)| Hotels Reviews | 2 - May - 2017 | jljorro |
 
 Next, it is explained each dataset in detail.
+
+## InCarMusic
+
+This dataset contains music ratings values. As context information this dataset has: **driving style, landscape, mood, natural phenomena, road type, sleepiness, traffic condition** and *weather**. The problem in this dataset is that for each user/rating there is only one context data, the rest is null. This dataset contains:
+* 4012 ratings
+* 42 users
+* 139 songs
+
+### Dataset configuration
+
+The dataset is in an xls file. This file contains 4 sheets.
+* *Contextual Rating* Contains all context ratings.
+* *Context Factor* A set of questions and its context value.
+* *Music Track* All songs with their descriptions.
+* *Music Category* All music category contained in the dataset.
+
+### Citation Information
+ * **In General**
+
+   *Baltrunas, Linas, et al.* **Incarmusic: Context-aware music recommendations in a car.** E-Commerce and Web Technologies. Springer Berlin Heidelberg, 2011. 89-100.
+
+* **In Latex**
+
+  ```
+  @incollection{
+    baltrunas2011incarmusic,
+    title={Incarmusic: Context-aware music recommendations in a car},
+    author={Baltrunas, Linas and Kaminskas, Marius and Ludwig, Bernd and Moling, Omar and Ricci, Francesco and Aydin, Aykan and L{\"u}ke, Karl-Heinz and Schwaiger, Roland},
+    booktitle={E-Commerce and Web Technologies},
+    pages={89--100},
+    year={2011},
+    publisher={Springer}
+}
+  ```
 
 ## Travel TripAdvisor v1
 
