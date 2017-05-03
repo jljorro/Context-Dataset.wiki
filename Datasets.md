@@ -50,7 +50,7 @@ The dataset is in an xls file. This file contains 4 sheets.
     pages={89--100},
     year={2011},
     publisher={Springer}
-}
+  }
   ```
 
 ## Travel TripAdvisor v1
