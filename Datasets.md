@@ -15,7 +15,7 @@ In this table is resumed all datasets included in the project, when they were in
 |Restaurant TijuanaRestaurant| Restaurants | 2 - May - 2017 | jljorro |
 |Travel STS| Tourist POIs | 2 - May - 2017 | jljorro |
 |[Travel TripAdvisor v1](#travel-tripadvisor-v1)| Hotels Reviews | 2 - May - 2017 | jljorro |
-|Travel TripAdvisor v2| Hotels Reviews | 2 - May - 2017 | jljorro |
+|[Travel TripAdvisor v2]()| Hotels Reviews | 2 - May - 2017 | jljorro |
 
 Next, it is explained each dataset in detail.
 
@@ -80,18 +80,17 @@ The dataset is in an csv file. Each row has the next information:
 ### Citation Information
  * **In General**
 
-   *Zheng, Y. and Burke, R. and Mobasher, B.* **Differential Context Relaxation for Context-aware Travel Recommendation**. 13th International Conference on Electronic Commerce and Web Technologies (EC-WEB 2012), pp. 88--99, 2012
+   *Zheng, Y., Mobasher, B. and Burke, R.* **Contexts Recommendation Using Multi-label Classification**. Proceedings of the 13th IEEE/WIC/ACM International Conference on Web Intelligence (WI 2014), 2014
 
 * **In Latex**
 
   ```
   @inproceedings{
-    zheng2012dcr,
-    tittle={Differential Context Relaxation for Context-aware Travel Recommendation},
-    author={Zheng, Y. and Burke, R. and Mobasher, B.},
-    booktitle={13th International Conference on Electronic Commerce and Web Technologies (EC-WEB 2012)},
-    doi = {10.1007/978-3-642-32273-0_8},
-    pages={88--99},
-    year={2012}
+    zheng2014contextrec,
+    title={Contexts Recommendation Using Multi-label Classification},
+    author={Zheng, Y. and Mobasher, B. and Burke, R.},
+    booktitle={Proceedings of the 13th IEEE/WIC/ACM International Conference on Web Intelligence (WI 2014)},
+    year={2014},
+    organization={IEEE/WIC/ACM}
   }
   ```
