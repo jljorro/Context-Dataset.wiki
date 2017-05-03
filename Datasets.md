@@ -14,8 +14,8 @@ In this table is resumed all datasets included in the project, when they were in
 |Restaurant JapanRestaurant| Restaurants | 2 - May - 2017 | jljorro |
 |Restaurant TijuanaRestaurant| Restaurants | 2 - May - 2017 | jljorro |
 |Travel STS| Tourist POIs | 2 - May - 2017 | jljorro |
-|[Travel TripAdvisor v1](#travel-tripadvisor-v1)| Hotels Reviews | 2 - May - 2017 | jljorro |
-|[Travel TripAdvisor v2]()| Hotels Reviews | 2 - May - 2017 | jljorro |
+|[Travel TripAdvisor v1](Datasets#travel-tripadvisor-v1)| Hotels Reviews | 2 - May - 2017 | jljorro |
+|[Travel TripAdvisor v2](Datasets#travel-tripadvisor-v2)| Hotels Reviews | 2 - May - 2017 | jljorro |
 
 Next, it is explained each dataset in detail.
 
