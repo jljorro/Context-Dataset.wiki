@@ -8,14 +8,14 @@ In this table is resumed all datasets included in the project, when they were in
 
 | Dataset name | Type dataset | Date posted | User |
 |---|---|---|---|
-|Mobile Frappe| App usage logs |2 - May - 2017 | jljorro |
-|Movie DePaulMovie| Movies | 2 - May - 2017 | jljorro |
-|[InCarMusic](Datasets#incarmusic)| Music | 2 - May - 2017 | jljorro |
-|Restaurant JapanRestaurant| Restaurants | 2 - May - 2017 | jljorro |
-|Restaurant TijuanaRestaurant| Restaurants | 2 - May - 2017 | jljorro |
-|Travel STS| Tourist POIs | 2 - May - 2017 | jljorro |
-|[Travel TripAdvisor v1](Datasets#travel-tripadvisor-v1)| Hotels Reviews | 2 - May - 2017 | jljorro |
-|[Travel TripAdvisor v2](Datasets#travel-tripadvisor-v2)| Hotels Reviews | 2 - May - 2017 | jljorro |
+|Mobile Frappe| App usage logs | 12 - May - 2017 | jljorro |
+|Movie DePaulMovie| Movies | 12 - May - 2017 | jljorro |
+|[InCarMusic](Datasets#incarmusic)| Music | 12 - May - 2017 | jljorro |
+|Restaurant JapanRestaurant| Restaurants | 12 - May - 2017 | jljorro |
+|Restaurant TijuanaRestaurant| Restaurants | 12 - May - 2017 | jljorro |
+|Travel STS| Tourist POIs | 12 - May - 2017 | jljorro |
+|[Travel TripAdvisor v1](Datasets#travel-tripadvisor-v1)| Hotels Reviews | 12 - May - 2017 | jljorro |
+|[Travel TripAdvisor v2](Datasets#travel-tripadvisor-v2)| Hotels Reviews | 12 - May - 2017 | jljorro |
 
 Next, it is explained each dataset in detail.
 
